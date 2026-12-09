@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Abdullah Bhatti Portfolio</title>
-<meta name="claude:search" content="A one-page developer portfolio for an application developer who builds custom business systems on Oracle Database and Oracle APEX. Visitors can try small working demos of a pharmacy invoice screen, an employee leave portal and a PDF data review screen, browse services, step through the delivery process on a transit-line diagram, and compose a project request to copy. Clean white layout with bold transit-map colours.">
+<meta name="claude:search" content="A one-page developer portfolio for an application developer who builds custom business systems on Oracle Database and Oracle APEX. Visitors can try small working demos of a pharmacy invoice screen, an employee leave portal and a PDF data review screen, browse services, read a sample of the database code, step through the delivery process on a transit-line diagram, compare ways to work together, read common questions, and compose a project request to copy. Clean white layout with bold transit-map colours.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap">
 <style>
@@ -44,7 +44,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 </style>
 <nav class="nav"><div class="wrap">
   <a class="brand" href="#top"><span class="logo">AB</span>Abdullah Bhatti</a>
-  <div class="links"><a href="#projects">Projects</a><a href="#services">Services</a><a href="#process">Process</a><a class="cta" href="#contact">Start a project</a></div>
+  <div class="links"><a href="#projects">Projects</a><a href="#services">Services</a><a href="#about">About</a><a href="#faq">Pricing &amp; FAQ</a><a class="cta" href="#contact">Start a project</a></div>
 </div></nav>
 
 <style>
@@ -66,8 +66,23 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
     </div>
     <div>
       <p class="lede">I design and build complete systems on Oracle Database and Oracle APEX, from the data model and business rules to the screens your team uses every day. Try the three demos below.</p>
-      <div class="facts"><span><i class="dot" style="background:var(--green)"></i>Based in Kuwait, working worldwide</span><span>OCI &amp; AI Certified</span><span>BS Data Science</span></div>
+      <div class="facts"><span><i class="dot" style="background:var(--green)"></i>Available for new projects</span><span>Based in Kuwait, working worldwide</span><span>OCI &amp; AI Certified</span></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:18px"><a class="btn b-blue" style="text-decoration:none;display:inline-flex;align-items:center" href="#contact">Discuss your project</a><a class="btn b-ghost" style="text-decoration:none;display:inline-flex;align-items:center" href="#demo">Try the live demos</a></div>
     </div>
+  </div>
+  <style>
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .stats div{padding:16px 18px;border-right:1px solid var(--line);border-top:6px solid var(--c)}
+  .stats div:last-child{border-right:0}
+  .stats b{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1.1}
+  .stats span{font-size:14px;color:var(--mute)}
+  @media(max-width:700px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+  </style>
+  <div class="stats">
+    <div style="--c:var(--red)"><b>3</b><span>complete business systems built end to end</span></div>
+    <div style="--c:var(--blue)"><b>100%</b><span>of business rules enforced in the database</span></div>
+    <div style="--c:var(--amber)"><b>10</b><span>document types read automatically from PDFs</span></div>
+    <div style="--c:var(--green)"><b>70+</b><span>automated tests on the document engine</span></div>
   </div>
 </div></header>
 
@@ -185,6 +200,25 @@ input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:va
 </div></section>
 
 <style>
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.why div{display:grid;gap:8px;align-content:start}
+.why i{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;color:#fff;background:var(--c)}
+.why h3{font-size:18px}
+.why p{font-size:15px;color:var(--mute)}
+@media(max-width:900px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.why{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="wrap">
+  <div class="sec-h"><h2>Why clients work with me</h2><p>Software that keeps working after go-live matters more than a quick demo.</p></div>
+  <div class="why">
+    <div style="--c:var(--red)"><i>1</i><h3>Your rules, enforced</h3><p>Validations live in database packages, so wrong data is stopped whether it comes from a screen, an import or an API.</p></div>
+    <div style="--c:var(--blue)"><i>2</i><h3>Secure by design</h3><p>Role-based access, hashed passwords, account lockout, row locking and a full audit trail of who changed what.</p></div>
+    <div style="--c:var(--amber)"><i>3</i><h3>You see progress weekly</h3><p>A test link from the first week, so you try real screens and shape the system while it is being built.</p></div>
+    <div style="--c:var(--green)"><i>4</i><h3>Clean handover</h3><p>Install scripts, documented packages and a user guide. The code is yours, and any Oracle developer can maintain it.</p></div>
+  </div>
+</div></section>
+
+<style>
 .svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .svc div{background:var(--card);padding:18px}
 .svc h3{font-size:17px;margin-bottom:6px}
@@ -195,6 +229,44 @@ input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:va
 <section class="band" id="services"><div class="wrap">
   <div class="sec-h"><h2>What I can build for you</h2><p>You explain how your business works; I turn it into an application that follows your rules.</p></div>
   <div class="svc" id="svc"></div>
+</div></section>
+
+<style>
+.code{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:32px;align-items:start}
+.code ul{margin:14px 0 0;padding-left:18px;display:grid;gap:8px}
+.term{background:#11151a;border-radius:12px;overflow:hidden;border:1px solid #252b35}
+.term .th{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:#1b2027;color:#9aa4b2;font-size:13px}
+.term .th button{border:1px solid #333b46;background:#222831;color:#fff;border-radius:6px;padding:6px 10px;font-size:13px;min-height:36px}
+.term pre{margin:0;padding:16px;color:#dfe5ec;font:13.5px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:auto}
+.kw{color:#7fb2ff}.cm{color:#7d8794}.st{color:#ffc94d}
+@media(max-width:860px){.code{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="code" style="background:var(--panel)"><div class="wrap code">
+  <div><h2>The rules live in the database</h2>
+    <p style="margin-top:12px;color:var(--mute)">Every screen calls a package procedure. The procedure checks the rules, locks what it changes and logs who did it. Here is the style of code you get, simplified.</p>
+    <ul><li>One place for each rule, easy to find and change</li><li>Clear error messages for users, technical details in a log</li><li>Optimistic locking, so two people never overwrite each other</li></ul>
+  </div>
+  <div class="term"><div class="th"><span>pkg_leave.approve_leave</span><button id="copyCode">Copy</button></div>
+<pre id="codeTxt"><span class="kw">PROCEDURE</span> approve_leave (p_request_id <span class="kw">IN NUMBER</span>, p_row_version <span class="kw">IN NUMBER</span>) <span class="kw">IS</span>
+  l_req  leave_requests%<span class="kw">ROWTYPE</span>;
+<span class="kw">BEGIN</span>
+  l_req := lock_request(p_request_id, p_row_version);  <span class="cm">-- stops lost updates</span>
+
+  <span class="kw">IF</span> l_req.status &lt;&gt; <span class="st">'PENDING_HR'</span> <span class="kw">THEN</span>
+    raise_error(<span class="st">'LEAVE_NOT_PENDING'</span>);                <span class="cm">-- friendly EN / AR message</span>
+  <span class="kw">END IF</span>;
+  <span class="kw">IF</span> l_req.days &gt; leave_balance(l_req.emp_id, l_req.leave_type) <span class="kw">THEN</span>
+    raise_error(<span class="st">'LEAVE_BALANCE_LOW'</span>);
+  <span class="kw">END IF</span>;
+
+  <span class="kw">UPDATE</span> leave_requests
+     <span class="kw">SET</span> status = <span class="st">'APPROVED'</span>, approved_by = current_user_name,
+         approved_on = <span class="kw">SYSDATE</span>, row_version = row_version + 1
+   <span class="kw">WHERE</span> request_id = p_request_id;
+
+  notify_employee(l_req.emp_id, <span class="st">'LEAVE_APPROVED'</span>);  <span class="cm">-- email in the same transaction</span>
+  audit_log(<span class="st">'LEAVE'</span>, p_request_id, <span class="st">'APPROVED'</span>);
+<span class="kw">END</span> approve_leave;</pre></div>
 </div></section>
 
 <style>
@@ -224,8 +296,29 @@ input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:va
 .certs small{display:block;color:var(--mute);font-weight:400}
 @media(max-width:820px){.skills{grid-template-columns:minmax(0,1fr)}.sk div{grid-template-columns:minmax(0,1fr);gap:2px}}
 </style>
-<section class="band"><div class="wrap skills">
-  <div><h2 style="margin-bottom:18px">Skills</h2><div class="sk">
+<style>
+.tl{display:grid;gap:0;margin:0 0 8px;padding:0;list-style:none}
+.tl li{display:grid;grid-template-columns:7.5em 22px minmax(0,1fr);gap:12px;align-items:start}
+.tl time{font-weight:700;font-size:14px;color:var(--mute);padding-top:2px;white-space:nowrap}
+.tl .ln{position:relative;align-self:stretch}
+.tl .ln::before{content:"";position:absolute;left:8px;top:0;bottom:0;width:6px;background:var(--line)}
+.tl .ln::after{content:"";position:absolute;left:2px;top:4px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:5px solid var(--c,var(--green))}
+.tl div{padding-bottom:18px}
+.tl b{display:block}
+.tl p{font-size:15px;color:var(--mute)}
+</style>
+<section class="band" id="about"><div class="wrap skills">
+  <div><h2 style="margin-bottom:18px">About me</h2>
+    <p style="margin-bottom:20px">I am Abdullah Bhatti, an application developer in Kuwait. I came to software through data science, which is why I start every project with the data: what it is, who changes it and which rules keep it correct. Then I build the screens around it.</p>
+    <ol class="tl">
+      <li style="--c:var(--blue)"><time>2021–2025</time><span class="ln"></span><div><b>BS Data Science</b><p>University of Management and Technology, Lahore</p></div></li>
+      <li style="--c:var(--green)"><time>Nov 2025 –</time><span class="ln"></span><div><b>Oracle Developer, Kuwait</b><p>Database applications and backend automation for a holding company</p></div></li>
+      <li style="--c:var(--red)"><time>2026</time><span class="ln"></span><div><b>Pharmacy Management System</b><p>Built and delivered to a client: sales, returns, stock, payments, user rights</p></div></li>
+      <li style="--c:var(--amber)"><time>2026</time><span class="ln"></span><div><b>Document Automation Engine</b><p>PDF invoices and orders read into verified database records</p></div></li>
+      <li style="--c:var(--blue)"><time>Now</time><span class="ln"></span><div><b>HR &amp; Payroll with Self-Service</b><p>Two connected APEX apps with approvals, documents and secure login</p></div></li>
+    </ol>
+  </div>
+  <div style="display:grid;gap:32px;align-content:start"><div><h2 style="margin-bottom:18px">Skills</h2><div class="sk">
     <div><b>Database</b><span>SQL, PL/SQL packages, data modelling, dynamic SQL, performance and security</span></div>
     <div><b>Oracle APEX</b><span>Pages, forms, interactive reports, authorization, custom login, email, printing</span></div>
     <div><b>Integration</b><span>REST APIs, ORDS, JSON, web services</span></div>
@@ -233,7 +326,40 @@ input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:va
     <div><b>Approach</b><span>Every rule and validation lives in the database, so data stays correct however it is entered</span></div>
   </div></div>
   <div class="certs"><h2 style="margin-bottom:10px">Certifications</h2>
-    <div>Oracle Cloud Infrastructure Certified</div><div>OCI AI Foundations Associate</div><div>Oracle AI Database Foundation</div><div>Data Visualization with Tableau<small>UC Davis</small></div><div>BS Data Science<small>University of Management and Technology, Lahore, 2021–2025</small></div>
+    <div>Oracle Cloud Infrastructure Certified</div><div>OCI AI Foundations Associate</div><div>Oracle AI Database Foundation</div><div>Data Visualization with Tableau<small>UC Davis</small></div>
+  </div></div>
+</div></section>
+
+<style>
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:36px}
+.plan{border:1px solid var(--line);border-radius:12px;padding:20px;display:grid;gap:10px;align-content:start;background:var(--card)}
+.plan h3{font-size:20px}
+.plan .for{font-size:14px;color:var(--mute)}
+.plan ul{margin:0;padding-left:18px;display:grid;gap:5px;font-size:15px}
+.plan.main{border:2px solid var(--blue)}
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.faq details{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--card)}
+.faq summary{font-weight:700;cursor:pointer;min-height:28px}
+.faq p{margin-top:8px;color:var(--mute);font-size:15px}
+@media(max-width:900px){.plans,.faq{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="faq" style="background:var(--panel)"><div class="wrap">
+  <div class="sec-h"><h2>Ways to work together</h2><p>Every project starts with a free call and a written proposal. You pay by milestone, not upfront in full.</p></div>
+  <div class="plans">
+    <div class="plan main"><h3>Fixed-price project</h3><p class="for">For a new system or module with a clear scope</p><ul><li>Written scope, price and timeline</li><li>Paid in milestones as parts are delivered</li><li>Weekly test link and progress updates</li><li>30 days of free fixes after go-live</li></ul></div>
+    <div class="plan"><h3>Hourly work</h3><p class="for">For changes, reports or fixes to an existing app</p><ul><li>Start within days</li><li>Time reported per task</li><li>Good for Oracle Forms or APEX upgrades in steps</li></ul></div>
+    <div class="plan"><h3>Monthly support</h3><p class="for">For businesses already running an Oracle app</p><ul><li>A set number of hours each month</li><li>Bug fixes, small features, performance checks</li><li>One developer who knows your system</li></ul></div>
+  </div>
+  <div class="sec-h" style="margin-bottom:16px"><h2>Questions clients ask</h2></div>
+  <div class="faq">
+    <details open><summary>How much does a system cost?</summary><p>It depends on the number of screens, rules and reports. After a short call I send a fixed price for the agreed scope, so there are no surprises.</p></details>
+    <details><summary>How long does it take?</summary><p>A focused module (for example leave requests or stock) usually takes 2 to 4 weeks. A complete system with several modules takes 1 to 3 months.</p></details>
+    <details><summary>Do I need to buy Oracle licences?</summary><p>Not always. Oracle APEX is free with Oracle Database, and Oracle Cloud has an Always Free tier for small systems. If you already run Oracle, I build on your server.</p></details>
+    <details><summary>Who owns the code?</summary><p>You do. You receive the full source, install scripts and documentation once the project is paid.</p></details>
+    <details><summary>Can you work with our existing Oracle Forms or database?</summary><p>Yes. I can extend your current database, add APEX screens beside it, or move Oracle Forms screens to APEX step by step.</p></details>
+    <details><summary>Can the app be in Arabic?</summary><p>Yes. APEX supports Arabic with right-to-left layout, and messages can be shown in English or Arabic per user.</p></details>
+    <details><summary>How do we communicate across time zones?</summary><p>I work from Kuwait (GMT+3) and keep regular overlap with UK and European hours, plus evening calls for US clients. Email and WhatsApp for quick questions.</p></details>
+    <details><summary>What happens after delivery?</summary><p>30 days of free fixes for anything that does not work as agreed, then optional monthly support or hourly work as you need it.</p></details>
   </div>
 </div></section>
 
@@ -374,6 +500,7 @@ const drawReq=()=>{$('#reqOut').textContent=reqText()};
 $('#needs').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const n=b.textContent;picked.has(n)?picked.delete(n):picked.add(n);drawNeeds();drawReq()});
 ['#rqCo','#rqTxt','#rqWhen'].forEach(id=>$(id).addEventListener('input',drawReq));
 $('#req').addEventListener('submit',e=>{e.preventDefault();copy(reqText(),$('#reqMsg'),'Copied. Paste it into an email to abdullahazhar357@gmail.com')});
+$('#copyCode').addEventListener('click',()=>copy($('#codeTxt').textContent,$('#copyCode'),'Copied'));
 $('#copyMail').addEventListener('click',()=>copy('abdullahazhar357@gmail.com',$('#copyMail'),'Copied'));
 drawNeeds();drawReq();
 }
