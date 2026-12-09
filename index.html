@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Abdullah Bhatti Portfolio</title>
-<meta name="claude:search" content="A one-page developer portfolio for an application developer who builds custom business systems on Oracle Database and Oracle APEX. Visitors can try small working demos of a pharmacy invoice screen, an employee leave portal and a PDF data review screen, browse services, read a sample of the database code, step through the delivery process on a transit-line diagram, compare ways to work together, read common questions, and compose a project request to copy. Clean white layout with bold transit-map colours.">
+<meta name="claude:search" content="A one-page developer portfolio for an application developer who builds custom business systems on Oracle Database and Oracle APEX. Visitors can try small working demos of a pharmacy invoice screen, an employee leave portal and a PDF data review screen, browse services, read a sample of the database code, step through the delivery process on a transit-line diagram, compare ways to work together, read common questions, and compose a project request to copy. A button switches between a light day theme and a dark night theme. Clean white layout with bold transit-map colours.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap">
 <style>
@@ -41,10 +41,16 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .links a{text-decoration:none;padding:8px 12px;border-radius:20px;font-weight:600;font-size:15px}
 .links a:hover{background:var(--panel)}
 .links a.cta{background:var(--ink);color:var(--bg)}
+.right{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.theme{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--panel);display:grid;place-items:center}
+.theme svg{width:20px;height:20px}
+.theme .moon{display:none}
+:root[data-theme=dark] .theme .sun{display:none}:root[data-theme=dark] .theme .moon{display:block}
 </style>
 <nav class="nav"><div class="wrap">
   <a class="brand" href="#top"><span class="logo">AB</span>Abdullah Bhatti</a>
-  <div class="links"><a href="#projects">Projects</a><a href="#services">Services</a><a href="#about">About</a><a href="#faq">Pricing &amp; FAQ</a><a class="cta" href="#contact">Start a project</a></div>
+  <div class="right"><div class="links"><a href="#projects">Projects</a><a href="#services">Services</a><a href="#about">About</a><a href="#faq">Pricing &amp; FAQ</a><a class="cta" href="#contact">Start a project</a></div>
+  <button class="theme" id="theme" aria-label="Switch day or night theme" title="Day / night"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></button></div>
 </div></nav>
 
 <style>
@@ -65,7 +71,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
       <h1>Business software built around the way your company works</h1>
     </div>
     <div>
-      <p class="lede">I design and build complete systems on Oracle Database and Oracle APEX, from the data model and business rules to the screens your team uses every day. Try the three demos below.</p>
+      <p class="lede">I design and build complete systems on Oracle Database and Oracle APEX, from the data model and business rules to the screens your team uses every day. See the projects and try them in the live demos.</p>
       <div class="facts"><span><i class="dot" style="background:var(--green)"></i>Available for new projects</span><span>Based in Kuwait, working worldwide</span><span>OCI &amp; AI Certified</span></div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:18px"><a class="btn b-blue" style="text-decoration:none;display:inline-flex;align-items:center" href="#contact">Discuss your project</a><a class="btn b-ghost" style="text-decoration:none;display:inline-flex;align-items:center" href="#demo">Try the live demos</a></div>
     </div>
@@ -85,6 +91,34 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
     <div style="--c:var(--green)"><b>70+</b><span>automated tests on the document engine</span></div>
   </div>
 </div></header>
+
+<style>
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.sec-h p{color:var(--mute);max-width:52ch}
+.proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pc{border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:12px;background:var(--card);border-top:8px solid var(--c)}
+.pc h3{font-size:21px}
+.pc .st{font-size:13px;font-weight:700;color:var(--mute)}
+.pc ul{margin:0;padding-left:18px;display:grid;gap:5px;font-size:15px}
+.pc .stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.pc .stack span{font-size:13px;padding:3px 9px;border-radius:12px;background:var(--panel);font-weight:600}
+.pc button{align-self:flex-start;border:2px solid var(--c);background:transparent;border-radius:8px;padding:8px 14px;font-weight:700;min-height:44px}
+@media(max-width:900px){.proj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="projects" style="background:var(--panel)"><div class="wrap">
+  <div class="sec-h"><h2>Three systems, three lines</h2><p>Each project solves a real business process end to end, with all rules enforced in the database.</p></div>
+  <div class="proj">
+    <article class="pc" style="--c:var(--red)"><span class="st">Delivered to a client</span><h3>Pharmacy Management System</h3>
+      <ul><li>Medicines, suppliers, stock by batch and expiry</li><li>Sales invoices with automatic stock reduction</li><li>Returns limited to what was sold</li><li>Payments, partial payments, customer balances</li><li>User rights per page and per button, row locking, audit trail</li></ul>
+      <div class="stack"><span>Oracle APEX</span><span>PL/SQL packages</span><span>Authorization</span></div><button data-go="ph">Try the invoice demo</button></article>
+    <article class="pc" style="--c:var(--blue)"><span class="st">In development</span><h3>HR &amp; Payroll + Employee Self-Service</h3>
+      <ul><li>Two connected apps sharing one secure login</li><li>Employees, departments, grades, documents with expiry tracking</li><li>Leave requests with approval paths and email alerts</li><li>Salted password hashes, lockout, forced password change</li><li>Multi-company data, English and Arabic messages</li></ul>
+      <div class="stack"><span>Oracle APEX</span><span>PL/SQL</span><span>APEX_MAIL</span></div><button data-go="hr">Try the leave demo</button></article>
+    <article class="pc" style="--c:var(--amber)"><span class="st">Built for an employer</span><h3>Document Automation Engine</h3>
+      <ul><li>Reads PDF invoices, orders and statements into tables</li><li>Any layout and any number of columns</li><li>Recognises 10 document types in English and Arabic</li><li>Checks totals, then review, draft and post</li><li>Duplicate protection, audit, reversal instead of deletion</li></ul>
+      <div class="stack"><span>PL/SQL</span><span>Dynamic SQL</span><span>Oracle APEX</span></div><button data-go="pdf">Try the review demo</button></article>
+  </div>
+</div></section>
 
 <style>
 .app{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card);box-shadow:0 1px 0 var(--line)}
@@ -131,7 +165,8 @@ input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:va
 .meta b{font-weight:700}
 .verdict{padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px}
 </style>
-<section class="band" style="padding-top:0"><div class="wrap">
+<section class="band" id="try"><div class="wrap">
+<div class="sec-h"><h2>Try the systems yourself</h2><p>Small working versions of each project. Change quantities, apply for leave, untick rows and watch the rules react.</p></div>
 <div class="app" id="demo">
   <div class="bar"><b>Live demo</b><span style="font-size:13px;color:#9aa4b2">sample data</span>
     <div class="tabs" role="tablist">
@@ -169,34 +204,6 @@ input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:va
     <p class="note">Column roles were detected automatically. Every row is checked: quantity × price must equal the line total.</p>
   </div>
 </div>
-</div></section>
-
-<style>
-.sec-h{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
-.sec-h p{color:var(--mute);max-width:52ch}
-.proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.pc{border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:12px;background:var(--card);border-top:8px solid var(--c)}
-.pc h3{font-size:21px}
-.pc .st{font-size:13px;font-weight:700;color:var(--mute)}
-.pc ul{margin:0;padding-left:18px;display:grid;gap:5px;font-size:15px}
-.pc .stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
-.pc .stack span{font-size:13px;padding:3px 9px;border-radius:12px;background:var(--panel);font-weight:600}
-.pc button{align-self:flex-start;border:2px solid var(--c);background:transparent;border-radius:8px;padding:8px 14px;font-weight:700;min-height:44px}
-@media(max-width:900px){.proj{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="projects" style="background:var(--panel)"><div class="wrap">
-  <div class="sec-h"><h2>Three systems, three lines</h2><p>Each project solves a real business process end to end, with all rules enforced in the database.</p></div>
-  <div class="proj">
-    <article class="pc" style="--c:var(--red)"><span class="st">Delivered to a client</span><h3>Pharmacy Management System</h3>
-      <ul><li>Medicines, suppliers, stock by batch and expiry</li><li>Sales invoices with automatic stock reduction</li><li>Returns limited to what was sold</li><li>Payments, partial payments, customer balances</li><li>User rights per page and per button, row locking, audit trail</li></ul>
-      <div class="stack"><span>Oracle APEX</span><span>PL/SQL packages</span><span>Authorization</span></div><button data-go="ph">Try the invoice demo</button></article>
-    <article class="pc" style="--c:var(--blue)"><span class="st">In development</span><h3>HR &amp; Payroll + Employee Self-Service</h3>
-      <ul><li>Two connected apps sharing one secure login</li><li>Employees, departments, grades, documents with expiry tracking</li><li>Leave requests with approval paths and email alerts</li><li>Salted password hashes, lockout, forced password change</li><li>Multi-company data, English and Arabic messages</li></ul>
-      <div class="stack"><span>Oracle APEX</span><span>PL/SQL</span><span>APEX_MAIL</span></div><button data-go="hr">Try the leave demo</button></article>
-    <article class="pc" style="--c:var(--amber)"><span class="st">Built for an employer</span><h3>Document Automation Engine</h3>
-      <ul><li>Reads PDF invoices, orders and statements into tables</li><li>Any layout and any number of columns</li><li>Recognises 10 document types in English and Arabic</li><li>Checks totals, then review, draft and post</li><li>Duplicate protection, audit, reversal instead of deletion</li></ul>
-      <div class="stack"><span>PL/SQL</span><span>Dynamic SQL</span><span>Oracle APEX</span></div><button data-go="pdf">Try the review demo</button></article>
-  </div>
 </div></section>
 
 <style>
@@ -406,6 +413,13 @@ input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:va
 const $=s=>document.querySelector(s);
 const fmt=(n,d=3)=>n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 const copy=async(t,el,ok)=>{try{await navigator.clipboard.writeText(t);el.textContent=ok}catch(e){el.textContent='Copy blocked here; select the text and copy it.'}};
+
+/* day / night theme */
+const root=document.documentElement;
+const sysDark=()=>window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;
+let saved=null;try{saved=localStorage.getItem('ab-theme')}catch(e){}
+if(saved==='dark'||saved==='light')root.dataset.theme=saved;else if(!root.dataset.theme)root.dataset.theme=sysDark()?'dark':'light';
+$('#theme').addEventListener('click',()=>{const t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('ab-theme',t)}catch(e){}});
 
 /* tabs */
 const tabs=[...document.querySelectorAll('.tab')];
